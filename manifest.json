@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "CivitAI Model Extractor",
+  "version": "1.1.0",
+  "description": "Extract model data from civitai.red pages into an XLSX file with images and generation prompts",
+  "permissions": ["activeTab", "scripting", "storage", "unlimitedStorage"],
+  "host_permissions": ["https://civitai.red/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CivitAI Model Extractor",
+    "default_icon": {
+      "16":  "icons/icon16.png",
+      "48":  "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
